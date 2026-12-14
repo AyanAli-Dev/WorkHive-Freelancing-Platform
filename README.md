@@ -1,1 +1,2 @@
 - [x] User System - Login / Signup - DONE Day 3
+- [x] Job Posting System - DONE Day 4
