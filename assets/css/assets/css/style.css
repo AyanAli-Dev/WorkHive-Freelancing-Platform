@@ -1,1 +1,18 @@
 
+body{font-family:Arial; margin:0; background:#f5f5f5}
+.header{background:#111; color:white; padding:15px 30px; display:flex; justify-content:space-between; align-items:center}
+.logo{font-size:24px; font-weight:bold; color:#00e676}
+.header a{color:white; text-decoration:none; margin:0 12px}
+.btn-join{background:#00e676; color:#111 !important; padding:8px 15px; border-radius:10px; font-weight:bold}
+.hero{background:#111; color:white; text-align:center; padding:60px 20px}
+.hero h1{font-size:36px}
+.hero span{color:#00e676}
+.search-box{margin:20px auto; max-width:500px; display:flex}
+.search-box input{flex:1; padding:12px; border-radius:10px 0 0 10px; border:none}
+.search-box button{background:#00e676; border:none; padding:12px 20px; border-radius:0 10px 10px 0; font-weight:bold; cursor:pointer}
+.section{padding:30px; max-width:1100px; margin:auto}
+.cards{display:flex; flex-wrap:wrap; gap:20px; justify-content:center}
+.card{background:white; width:230px; padding:20px; border-radius:15px; text-align:center; box-shadow:0 0 10px #ddd}
+.card .emoji{font-size:50px}
+.card button{background:#111; color:white; border:none; padding:10px 18px; border-radius:10px; cursor:pointer; margin-top:10px}
+footer{background:#111; color:white; text-align:center; padding:15px}
