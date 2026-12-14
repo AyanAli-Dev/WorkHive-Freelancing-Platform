@@ -3,6 +3,9 @@
 Pakistan ka apna Freelancing Marketplace, jahan Client kaam de sakta hai aur Freelancer kaam le sakta hai. 【entity-Fiverr¦canonical_name=Fiverr】 jaisa complete platform.
 
 ## ✨ Features
+- Chat System - Freelancer se direct baat karna
+- Payment System - JazzCash / Easypaisa se payment
+- Orders Track Karna
 
 ### For Client
 - Job Post Karna - Title, Category, Budget ke saath
@@ -38,5 +41,6 @@ Pakistan ka apna Freelancing Marketplace, jahan Client kaam de sakta hai aur Fre
 
 ## 🎯 Status
 ✅ Completed - All 8 Days Done!
+
 
 © 2026 WorkHive - All Rights Reserved
