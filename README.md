@@ -39,4 +39,4 @@ Pakistan ka apna Freelancing Marketplace, jahan Client kaam de sakta hai aur Fre
 ## 🎯 Status
 ✅ Completed - All 7 Days Done!
 
-Made with 💖 by Semona
+Made by AyanAli-Dev
