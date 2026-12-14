@@ -1,3 +1,5 @@
 - [x] User System - Login / Signup - DONE Day 3
 - [x] Job Posting System - DONE Day 4
 - [x] Freelancer Profile System - DONE Day 5
+- [x] Admin Dashboard - DONE Day 6
+- [ ] Final Polish - Day 7 Left
