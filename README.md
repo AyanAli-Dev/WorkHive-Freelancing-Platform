@@ -21,6 +21,7 @@ Pakistan ka apna Freelancing Marketplace, jahan Client kaam de sakta hai aur Fre
 - Admin Dashboard - Total Users, Jobs, Orders, Earning
 - Jobs Approve / Reject Karna
 - Latest Users Dekhna
+- Chat aur Orders ko monitor karna
 
 ## 🛠️ Tech Used
 - PHP
