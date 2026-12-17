@@ -1,48 +1,55 @@
-# 💼 WorkHive - Freelancing Platform
+# WorkHive - Freelancing Platform
 
-Pakistan ka apna Freelancing Marketplace, jahan Client kaam de sakta hai aur Freelancer kaam le sakta hai. 【entity-Fiverr¦canonical_name=Fiverr】 jaisa complete platform.
+A freelancing marketplace where clients can post jobs and hire freelancers, and freelancers can create profiles, apply for jobs and manage their orders.
 
-## ✨ Features
+---
 
-### For Client
-- Job Post Karna - Title, Category, Budget ke saath
-- Freelancers Ki List Dekhna
-- Freelancer Profile Dekhna - Skills, Rating, Reviews
-- Chat System - Freelancer se direct baat karna
-- Payment System - 【entity-JazzCash¦canonical_name=JazzCash】 / 【entity-Easypaisa¦canonical_name=Easypaisa】 se payment
-- Orders Track Karna
+## Features
 
-### For Freelancer
-- Profile Banana - Skills, Experience, Rating
-- Jobs Dekhna Aur Apply Karna
-- Apni Services Dikhana
+### For Clients
+- Post a job with title, category and budget
+- Browse freelancers list
+- View freelancer profiles with skills, rating and reviews
+- Chat system to talk directly with freelancers
+- Payment through 【entity-JazzCash¦canonical_name=JazzCash】 and 【entity-Easypaisa¦canonical_name=Easypaisa】
+- Track orders
+
+### For Freelancers
+- Create a profile with skills and experience
+- Browse jobs and apply
+- Show their services
 
 ### For Admin
-- Admin Dashboard - Total Users, Jobs, Orders, Earning
-- Jobs Approve / Reject Karna
-- Latest Users Dekhna
-- Chat aur Orders ko monitor karna
+- Admin dashboard with total users, jobs, orders and earnings
+- Approve or reject jobs
+- View latest users
+- Monitor chat and orders
 
-## 🛠 Tech Used
+## Project Structure
+
+- `index.php` - Home page
+- `login.php` / `signup.php` - User system
+- `post-job.php` / `jobs.php` - Job system
+- `freelancers.php` / `profile.php` - Freelancer system
+- `chat.php` - Chat system
+- `checkout.php` / `orders.php` - Payment and orders system
+- `admin/dashboard.php` - Admin dashboard
+
+## Tech Stack
+
 - PHP
-- MySQL (Database Ready)
-- HTML, CSS, JavaScript
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
 
-## 📁 Project Structure
-- index.php - Home Page
-- login.php / signup.php - User System
-- post-job.php / jobs.php - Job System
-- freelancers.php / profile.php - Freelancer System
-- chat.php - Chat System
-- checkout.php / orders.php - Payment & Orders System
-- admin/dashboard.php - Admin Dashboard
+## How to Run
 
-## 🚀 How To Run
-1. Repo ko download karo
-2. XAMPP me htdocs folder me paste karo
-3. Browser me localhost/WorkHive kholo
+1. Download this repository
+2. Paste it in the `htdocs` folder of XAMPP
+3. Open `localhost/WorkHive` in your browser
 
-## 🎯 Status
-✅ Completed - All 10 Days Done! Chat + Payment + Orders Included
+---
 
-© 2026 WorkHive - All Rights Reserved
+Built by **Ayan Ali**
